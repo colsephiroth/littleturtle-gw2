@@ -4,6 +4,8 @@
 ## Author: colsephiroth
 ## Version: @project-version@
 ## X-License: MIT
+## X-Curse-Project-ID: 1873820
+## X-Website: https://github.com/colsephiroth/littleturtle-gw2
 ## SavedVariables: LittleTurtleGW2DB
 ## Dependencies: GW2_UI, SpokenAll
 ## IconTexture: Interface\AddOns\LittleTurtleGW2\Media\Logo

@@ -77,11 +77,11 @@ tests/harness.py        mocked game, GW2 UI and Spoken. Prints LOAD OK, FIRST OK
    skipped with it).
 4. In game: `/dump GW2_ADDON.private.GW2_UI_VERSION`, and that no welcome window opens on a
    new character.
-5. CurseForge: the owner creates the project (2026-12-14), as the project type "Experimental",
-   which CurseForge keeps out of the app and out of the site's search ("i want it to not show
-   up to people other than me or with the link right now"). Then: its ID in the `.toc`
-   (`X-Curse-Project-ID`), the repo secret `CF_API_KEY`, and a logo of its own (the turtle's
-   is used for now).
+5. CurseForge: project 1873820, created by the owner on 2026-12-14 and shown as "Unlisted"
+   ("i want it to not show up to people other than me or with the link right now"). Its ID
+   is in the `.toc`. Left: the repo secret `CF_API_KEY` (the owner's, for tagged releases to
+   upload), listing it publicly when the owner says so, and a logo of its own (the turtle's
+   is used for now). The page text is pasted by hand from `docs/`.
 6. Game settings, keybindings, map marks and the other addons of LittleTurtle: none are here.
 
 ## How to work here
