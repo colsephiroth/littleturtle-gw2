@@ -1,12 +1,14 @@
 # LittleTurtle Forever GW2
 
-GW2 UI and Spoken on World of Warcraft: Forever, set up for you. Install this one addon and the
-CurseForge app brings [GW2 UI](https://www.curseforge.com/wow/addons/gw2-ui) and Spoken: English
-with it. Folder and in-game name: `LittleTurtleGW2`.
+An addon rollup for World of Warcraft: Forever, built around
+[GW2 UI](https://www.curseforge.com/wow/addons/gw2-ui). It is the owner's own set, and anyone
+is welcome to use it. Install this one addon and the CurseForge app brings the others with it.
+Folder and in-game name: `LittleTurtleGW2`.
 
 It is a sister of [LittleTurtle Forever](https://github.com/colsephiroth/littleturtle), which
-keeps the game's own look. This one is for players who want the GW2 UI look. The two do not need
-each other and are not meant to be installed together.
+keeps the game's own look. The two are not meant to be installed together.
+
+Right now the set is GW2 UI and Spoken: English. It will change.
 
 - Nothing is set until you switch it on: Options > AddOns > LittleTurtle GW2 > "GW2 UI and
   Spoken setup", or `/ltg addons`. Until then GW2 UI and Spoken are exactly as they come.

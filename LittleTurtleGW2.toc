@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: LittleTurtle GW2
-## Notes: GW2 UI and Spoken, set up for you on WoW: Forever. Skips their welcome windows and sets a few of their settings on first login, and can put back what was there before.
+## Notes: An addon rollup for WoW: Forever, built around GW2 UI. Nothing is changed for you unless you switch its setup on.
 ## Author: colsephiroth
 ## Version: @project-version@
 ## X-License: MIT

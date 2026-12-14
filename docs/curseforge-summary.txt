@@ -1,1 +1,1 @@
-GW2 UI and Spoken for WoW: Forever in one install, with an optional one-switch setup that skips their welcome windows and tunes a few settings. Reversible.
+My addon rollup for WoW: Forever, built around GW2 UI. One install brings the set I play with.

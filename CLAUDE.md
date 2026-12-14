@@ -5,6 +5,10 @@
 - A sister of LittleTurtle (github.com/colsephiroth/littleturtle), which stays Blizzard-native.
   The owner, 2026-12-14: "it'd be a separate addon but i'd think gw2 + spoken would be our base
   for that one".
+- What it is (the owner, 2026-12-14): "an addon rollup for me that other people can use, the
+  specific things in use right now are less relevant other than GW2 UI". So the CurseForge
+  text is short, names GW2 UI and does not list the other addons or the settings. The README
+  keeps the detail.
 - Started 2026-12-14 as a skeleton. Nothing has been seen in game.
 
 ## Structure
