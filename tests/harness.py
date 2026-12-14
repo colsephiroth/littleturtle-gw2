@@ -388,4 +388,4 @@ do
   say("RESTORE OK")
 end
 ''')
-print("ADDONS OK")
+lua.execute('say("ADDONS OK")')  # through Lua, like the other lines: Python's own print is buffered apart from them
