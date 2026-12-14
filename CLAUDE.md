@@ -89,3 +89,5 @@ python3 tests/harness.py .
 
 - Five lines must print; `ADDONS OK` stays the last.
 - A release is a `v*` tag, on the owner's say-so only.
+- No pull requests (the owner, 2026-12-14: "don't worry about pr's and all that shit, just do
+  branches and merges"). Work on a branch, run the harness, merge it into `main` and push.
