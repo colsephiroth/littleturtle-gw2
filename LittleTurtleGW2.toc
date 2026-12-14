@@ -1,0 +1,26 @@
+## Interface: 16001
+## Title: LittleTurtle GW2
+## Notes: GW2 UI and Spoken, set up for you on WoW: Forever. Skips their welcome windows and sets a few of their settings on first login, and can put back what was there before.
+## Author: colsephiroth
+## Version: @project-version@
+## X-License: MIT
+## SavedVariables: LittleTurtleGW2DB
+## Dependencies: GW2_UI, SpokenAll
+## IconTexture: Interface\AddOns\LittleTurtleGW2\Media\Logo
+
+# Core (order matters)
+Core\Init.lua
+Core\Events.lua
+Core\Database.lua
+Core\Modules.lua
+Core\Settings.lua
+Core\Slash.lua
+Core\Setup.lua
+Core\IntroWindow.lua
+
+# Feature modules go here, one file each under Modules\ (order does not matter)
+Modules\AddonsData.lua
+Modules\Addons.lua
+
+# Must be last: starts everything once all files above are loaded
+Core\Boot.lua

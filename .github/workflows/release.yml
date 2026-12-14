@@ -1,0 +1,25 @@
+# Publishes a release when a version tag (for example v0.1.0) is pushed.
+# The BigWigs packager builds the zip, reads .pkgmeta for the required dependencies, and uploads
+# to GitHub Releases and, when CF_API_KEY and the project ID in the .toc are set, to CurseForge.
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history, so the packager can build the changelog
+
+      - uses: BigWigsMods/packager@v2
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}

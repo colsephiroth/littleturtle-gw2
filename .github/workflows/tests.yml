@@ -1,0 +1,34 @@
+# Runs the mocked-API test harness on every pull request and on pushes to main.
+name: Tests
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  harness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - run: pip install lupa==2.8
+
+      # The harness exits non-zero on a failed assertion; ADDONS OK is its last line when
+      # every block ran.
+      - name: Run the harness
+        run: |
+          python3 tests/harness.py . | tee harness.log
+          tail -n 1 harness.log | grep -qx "ADDONS OK"

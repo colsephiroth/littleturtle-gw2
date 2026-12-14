@@ -1,0 +1,13 @@
+package-as: LittleTurtleGW2
+
+# Addons the CurseForge app installs automatically alongside LittleTurtle GW2.
+required-dependencies:
+  - gw2-ui
+  - spoken-english
+
+ignore:
+  - README.md
+  - docs
+  - .github
+  - CLAUDE.md
+  - tests
