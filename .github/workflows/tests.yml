@@ -18,7 +18,12 @@ jobs:
   harness:
     runs-on: ubuntu-latest
     steps:
+      # This repository uses SHA-256 object names. Without `ref`, the checkout action fetches the
+      # commit by its id, takes the 64 characters for a branch name and finds nothing. By name
+      # it works.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
